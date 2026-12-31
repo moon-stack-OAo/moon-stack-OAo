@@ -1,0 +1,26 @@
+name: 同步公开置顶仓库
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+permissions:
+  contents: write
+concurrency: profile-sync
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node --test .github/sync.test.mjs
+      - run: node .github/sync.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: 仅在主页变化时提交
+        run: |
+          if git diff --quiet -- README.md; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md
+          git commit -m '同步公开置顶仓库'
+          git push
