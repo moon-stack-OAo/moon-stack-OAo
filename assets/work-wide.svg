@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="728" height="243" viewBox="0 0 760 254">
+<style>
+text{font-family:Inter,Arial,"Microsoft YaHei",sans-serif}
+.ink{fill:#111525}.muted{fill:#505970}.paper{fill:#f0f4ff}.blue{fill:#315efb}
+@media(prefers-color-scheme:dark){
+  .ink{fill:#f4f7ff}.muted{fill:#acb6ca}.paper{fill:#151d31}.blue{fill:#7395ff}
+  .cover{fill:var(--night)}
+}
+</style>
+<defs><clipPath id="panel"><rect width="760" height="162" rx="14"/></clipPath></defs>
+<g clip-path="url(#panel)">
+<rect class="cover" width="760" height="162" fill="#dad6ff" style="--night:#373567"/>
+<g transform="translate(118 20)"><g fill="#5043bb">
+<rect width="524" height="176" rx="12" fill="white"/>
+<path fill="#f3f2ff" d="M12 0H129V176H0V12Q0 0 12 0"/>
+<text x="17" y="31" font-size="16" font-weight="bold">AI Studio</text>
+<text x="17" y="62" font-size="12" fill="#19243a">+　New chat<tspan x="31" dy="30">History</tspan></text>
+<rect x="295" y="17" width="210" height="33" rx="10" fill="#eceaff"/>
+<text x="310" y="38" font-size="13">Transcribe this recording.</text>
+<circle cx="162" cy="82" r="14"/><text x="155" y="87" font-size="13" fill="white">AI</text>
+<text x="190" y="72" font-size="12" fill="#19243a">Audio<tspan x="455" y="90" fill="#5043bb">0:24</tspan></text>
+<path stroke="#8576eb" stroke-width="3" d="M190 89v4M195 80v22M200 85v12M205 88v6M210 87v8M215 89v4M220 81v20M225 83v16M230 84v14M235 83v16M240 89v4M245 87v8M250 85v12M255 84v14M260 79v24M265 88v6M270 83v16M275 88v6M280 88v6M285 83v16M290 88v6M295 80v22M300 83v16M305 86v10M310 87v8M315 89v4M320 83v16M325 82v18M330 85v12M335 80v22M340 88v6M345 87v8M350 87v8M355 86v10M360 80v22M365 87v8M370 82v18M375 84v14M380 88v6M385 86v10M390 87v8M395 81v20M400 81v20M405 86v10M410 83v16M415 89v4M420 87v8M425 84v14M430 86v10M435 79v24"/>
+<rect x="148" y="119" width="354" height="34" rx="10" fill="#f3f4fa"/></g></g>
+</g>
+<text class="ink" x="1" y="196" font-size="19" font-weight="bold">Ai_Studio_Flutter</text>
+<text class="muted" x="726" y="195" text-anchor="end" font-size="13">Dart</text>
+<path d="M744 195l12-12m-11 0h11v11" fill="none" stroke="#6583bb" stroke-width="2"/>
+<text class="muted" x="1" y="224" font-size="14">本地多模态 AI 客户端</text>
+</svg>

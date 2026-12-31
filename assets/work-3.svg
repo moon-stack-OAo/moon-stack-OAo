@@ -1,15 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="364" height="108" viewBox="0 0 364 108">
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="246" viewBox="-6 0 382 254">
 <style>
-.panel{fill:#fff;stroke:#d7deea}text{font-family:Arial,"Microsoft YaHei",sans-serif;fill:#19243e}
-.meta{fill:#586780}
-@media(prefers-color-scheme:dark){.panel{fill:#121a29;stroke:#303d55}text{fill:#edf3ff}.meta{fill:#adbbd3}}
+text{font-family:Inter,Arial,"Microsoft YaHei",sans-serif}
+.ink{fill:#111525}.muted{fill:#505970}.paper{fill:#f0f4ff}.blue{fill:#315efb}
+@media(prefers-color-scheme:dark){
+  .ink{fill:#f4f7ff}.muted{fill:#acb6ca}.paper{fill:#151d31}.blue{fill:#7395ff}
+  .cover{fill:var(--night)}
+}
 </style>
-<rect class="panel" x="3.5" y="4.5" width="357" height="99" rx="13"/>
-<rect x="19" y="22" width="43" height="43" rx="12" fill="#e8dfff"/>
-<path transform="translate(27 30) scale(1.12)" d="M3 4h14v12H3z M3 8h14 M8 16v4h13V9h-4" stroke="#6943ac" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
-<path d="M329 34l10-10m-9 0h9v9" fill="none" stroke="#8695ae" stroke-width="1.6"/>
-<text x="76" y="37" font-size="17" font-weight="bold">wechat_tool</text>
-<text x="76" y="60" font-size="13" class="meta">调整窗口透明度的 Python 桌面工具</text>
-<circle cx="80" cy="82" r="4" fill="#5387bf"/>
-<text x="91" y="86" class="meta" font-size="12">Python</text>
+<defs><clipPath id="panel"><rect width="370" height="162" rx="14"/></clipPath></defs>
+<g clip-path="url(#panel)">
+<rect class="cover" width="370" height="162" fill="#d5eed1" style="--night:#234136"/>
+<g transform="translate(0 0)"><rect x="45" y="21" width="221" height="106" rx="10" fill="#248675"/>
+<path d="M62 36h.1m11 0h.1m11 0h.1" stroke="#9ce3c6" stroke-linecap="round" stroke-width="6"/>
+<rect x="84" y="51" width="238" height="90" rx="11" fill="white" opacity=".92"/>
+<text x="102" y="81" font-size="14" font-weight="bold" fill="#19243a">Window opacity<tspan x="269" fill="#137b60">75%</tspan></text>
+<path d="M102 110H304" stroke="#c6dad4" stroke-width="5"/><path d="M102 110H253" stroke="#137b60" stroke-width="5"/>
+<circle cx="253" cy="110" r="7" stroke="#137b60" stroke-width="5" fill="white"/></g>
+</g>
+<text class="ink" x="1" y="196" font-size="19" font-weight="bold">wechat_tool</text>
+<text class="muted" x="336" y="195" text-anchor="end" font-size="13">Python</text>
+<path d="M354 195l12-12m-11 0h11v11" fill="none" stroke="#6583bb" stroke-width="2"/>
+<text class="muted" x="1" y="224" font-size="14">调整窗口透明度的 Python 桌面工具</text>
 </svg>

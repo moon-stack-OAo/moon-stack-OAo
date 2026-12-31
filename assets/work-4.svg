@@ -1,15 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="364" height="108" viewBox="0 0 364 108">
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="246" viewBox="-6 0 382 254">
 <style>
-.panel{fill:#fff;stroke:#d7deea}text{font-family:Arial,"Microsoft YaHei",sans-serif;fill:#19243e}
-.meta{fill:#586780}
-@media(prefers-color-scheme:dark){.panel{fill:#121a29;stroke:#303d55}text{fill:#edf3ff}.meta{fill:#adbbd3}}
+text{font-family:Inter,Arial,"Microsoft YaHei",sans-serif}
+.ink{fill:#111525}.muted{fill:#505970}.paper{fill:#f0f4ff}.blue{fill:#315efb}
+@media(prefers-color-scheme:dark){
+  .ink{fill:#f4f7ff}.muted{fill:#acb6ca}.paper{fill:#151d31}.blue{fill:#7395ff}
+  .cover{fill:var(--night)}
+}
 </style>
-<rect class="panel" x="3.5" y="4.5" width="357" height="99" rx="13"/>
-<rect x="19" y="22" width="43" height="43" rx="12" fill="#ffead2"/>
-<path transform="translate(27 30) scale(1.12)" d="M20 14a8 8 0 1 1-16 0 8 8 0 1 1 16 0 M10 2h4 M12 2v4 M12 14l3-4 M18 8l2-2" stroke="#99491c" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
-<path d="M329 34l10-10m-9 0h9v9" fill="none" stroke="#8695ae" stroke-width="1.6"/>
-<text x="76" y="37" font-size="17" font-weight="bold">count_down_tool</text>
-<text x="76" y="60" font-size="13" class="meta">现代化深色主题桌面倒计时工具</text>
-<circle cx="80" cy="82" r="4" fill="#5387bf"/>
-<text x="91" y="86" class="meta" font-size="12">Python</text>
+<defs><clipPath id="panel"><rect width="370" height="162" rx="14"/></clipPath></defs>
+<g clip-path="url(#panel)">
+<rect class="cover" width="370" height="162" fill="#ffdbbe" style="--night:#603b2c"/>
+<g transform="translate(0 0)"><rect x="54" y="28" width="262" height="106" rx="17" fill="#212027"/>
+<text x="74" y="98" fill="white" font-size="53" font-weight="bold">24:08</text>
+<circle cx="271" cy="78" r="22" fill="#ff693e"/>
+<path d="M266 70v16m10-16v16" stroke="white" stroke-width="5"/>
+<path d="M78 116H292" stroke="#53484a" stroke-width="3"/><path d="M78 116H242" stroke="#ff693e" stroke-width="3"/></g>
+</g>
+<text class="ink" x="1" y="196" font-size="19" font-weight="bold">count_down_tool</text>
+<text class="muted" x="336" y="195" text-anchor="end" font-size="13">Python</text>
+<path d="M354 195l12-12m-11 0h11v11" fill="none" stroke="#6583bb" stroke-width="2"/>
+<text class="muted" x="1" y="224" font-size="14">现代化深色主题桌面倒计时工具</text>
 </svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="728" height="307" viewBox="0 0 760 320">
+<style>
+text{font-family:Inter,Arial,"Microsoft YaHei",sans-serif}
+.ink{fill:#111525}.muted{fill:#505970}.paper{fill:#f0f4ff}.blue{fill:#315efb}
+@media(prefers-color-scheme:dark){
+  .ink{fill:#f4f7ff}.muted{fill:#acb6ca}.paper{fill:#151d31}.blue{fill:#7395ff}
+  .cover{fill:var(--night)}
+}
+</style>
+<defs><clipPath id="hero"><rect width="760" height="244" rx="18"/></clipPath></defs>
+<g clip-path="url(#hero)">
+<rect class="paper" width="760" height="244"/>
+<g transform="translate(306 0)" fill="none" stroke-width="1.5">
+<path stroke="rgb(38,73,250)" d="M8 244 C124 217 69 -45 190 84 S305 145 364 0"/>
+<path stroke="rgb(41,76,250)" d="M10 244 C126 217 71 -43.3 192 85.7 S307 146.7 366 0"/>
+<path stroke="rgb(44,79,250)" d="M12 244 C128 217 73 -41.6 194 87.4 S309 148.4 368 0"/>
+<path stroke="rgb(47,82,250)" d="M14 244 C130 217 75 -39.9 196 89.1 S311 150.1 370 0"/>
+<path stroke="rgb(50,85,250)" d="M16 244 C132 217 77 -38.2 198 90.8 S313 151.8 372 0"/>
+<path stroke="rgb(53,88,250)" d="M18 244 C134 217 79 -36.5 200 92.5 S315 153.5 374 0"/>
+<path stroke="rgb(56,91,250)" d="M20 244 C136 217 81 -34.8 202 94.2 S317 155.2 376 0"/>
+<path stroke="rgb(59,94,250)" d="M22 244 C138 217 83 -33.1 204 95.9 S319 156.9 378 0"/>
+<path stroke="rgb(62,97,250)" d="M24 244 C140 217 85 -31.4 206 97.6 S321 158.6 380 0"/>
+<path stroke="rgb(65,100,250)" d="M26 244 C142 217 87 -29.700000000000003 208 99.3 S323 160.3 382 0"/>
+<path stroke="rgb(68,103,250)" d="M28 244 C144 217 89 -28 210 101 S325 162 384 0"/>
+<path stroke="rgb(71,106,250)" d="M30 244 C146 217 91 -26.3 212 102.7 S327 163.7 386 0"/>
+<path stroke="rgb(74,109,250)" d="M32 244 C148 217 93 -24.6 214 104.4 S329 165.4 388 0"/>
+<path stroke="rgb(77,112,250)" d="M34 244 C150 217 95 -22.900000000000002 216 106.1 S331 167.1 390 0"/>
+<path stroke="rgb(80,115,250)" d="M36 244 C152 217 97 -21.2 218 107.8 S333 168.8 392 0"/>
+<path stroke="rgb(83,118,250)" d="M38 244 C154 217 99 -19.5 220 109.5 S335 170.5 394 0"/>
+<path stroke="rgb(86,121,250)" d="M40 244 C156 217 101 -17.8 222 111.2 S337 172.2 396 0"/>
+<path stroke="rgb(89,124,250)" d="M42 244 C158 217 103 -16.1 224 112.9 S339 173.9 398 0"/>
+<path stroke="rgb(92,127,250)" d="M44 244 C160 217 105 -14.400000000000002 226 114.6 S341 175.6 400 0"/>
+<path stroke="rgb(95,130,250)" d="M46 244 C162 217 107 -12.700000000000003 228 116.3 S343 177.3 402 0"/>
+<path stroke="rgb(98,133,250)" d="M48 244 C164 217 109 -11 230 118 S345 179 404 0"/>
+<path stroke="rgb(101,136,250)" d="M50 244 C166 217 111 -9.300000000000004 232 119.69999999999999 S347 180.7 406 0"/>
+<path stroke="rgb(104,139,250)" d="M52 244 C168 217 113 -7.600000000000001 234 121.4 S349 182.4 408 0"/>
+<path stroke="rgb(107,142,250)" d="M54 244 C170 217 115 -5.899999999999999 236 123.1 S351 184.1 410 0"/>
+<path stroke="rgb(110,145,250)" d="M56 244 C172 217 117 -4.200000000000003 238 124.8 S353 185.8 412 0"/>
+<path stroke="rgb(113,148,250)" d="M58 244 C174 217 119 -2.5 240 126.5 S355 187.5 414 0"/>
+<path stroke="rgb(116,151,250)" d="M60 244 C176 217 121 -0.8000000000000043 242 128.2 S357 189.2 416 0"/>
+<path stroke="rgb(119,154,250)" d="M62 244 C178 217 123 0.8999999999999986 244 129.9 S359 190.9 418 0"/>
+<path stroke="rgb(122,157,250)" d="M64 244 C180 217 125 2.6000000000000014 246 131.6 S361 192.6 420 0"/>
+<path stroke="rgb(125,160,250)" d="M66 244 C182 217 127 4.299999999999997 248 133.3 S363 194.3 422 0"/>
+<path stroke="rgb(128,163,250)" d="M68 244 C184 217 129 6 250 135 S365 196 424 0"/>
+<path stroke="rgb(131,166,250)" d="M70 244 C186 217 131 7.699999999999996 252 136.7 S367 197.7 426 0"/>
+<path stroke="rgb(134,169,250)" d="M72 244 C188 217 133 9.399999999999999 254 138.4 S369 199.4 428 0"/>
+<path stroke="rgb(137,172,250)" d="M74 244 C190 217 135 11.100000000000001 256 140.1 S371 201.1 430 0"/>
+<path stroke="rgb(140,175,250)" d="M76 244 C192 217 137 12.799999999999997 258 141.8 S373 202.8 432 0"/>
+<path stroke="rgb(143,178,250)" d="M78 244 C194 217 139 14.5 260 143.5 S375 204.5 434 0"/>
+<path stroke="rgb(146,181,250)" d="M80 244 C196 217 141 16.199999999999996 262 145.2 S377 206.2 436 0"/>
+<path stroke="rgb(149,184,250)" d="M82 244 C198 217 143 17.9 264 146.9 S379 207.9 438 0"/>
+<path stroke="rgb(152,187,250)" d="M84 244 C200 217 145 19.599999999999994 266 148.6 S381 209.6 440 0"/>
+</g>
+<text class="ink" x="36" y="126" font-size="88" font-weight="bold" letter-spacing="-2" textLength="232" lengthAdjust="spacingAndGlyphs">Moon</text>
+<circle class="blue" cx="284" cy="119" r="9"/>
+<text class="muted" x="41" y="174" font-size="21">Full-stack developer</text>
+</g>
+<text x="0" y="299" font-size="24" font-weight="bold" class="ink">Selected projects</text>
+<text class="muted" x="760" y="298" text-anchor="end" font-size="14">Java　/　Spring Boot　/　Flutter　/　Cloudflare</text>
+</svg>

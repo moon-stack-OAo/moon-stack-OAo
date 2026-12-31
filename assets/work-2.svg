@@ -1,15 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="364" height="108" viewBox="0 0 364 108">
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="246" viewBox="-6 0 382 254">
 <style>
-.panel{fill:#fff;stroke:#d7deea}text{font-family:Arial,"Microsoft YaHei",sans-serif;fill:#19243e}
-.meta{fill:#586780}
-@media(prefers-color-scheme:dark){.panel{fill:#121a29;stroke:#303d55}text{fill:#edf3ff}.meta{fill:#adbbd3}}
+text{font-family:Inter,Arial,"Microsoft YaHei",sans-serif}
+.ink{fill:#111525}.muted{fill:#505970}.paper{fill:#f0f4ff}.blue{fill:#315efb}
+@media(prefers-color-scheme:dark){
+  .ink{fill:#f4f7ff}.muted{fill:#acb6ca}.paper{fill:#151d31}.blue{fill:#7395ff}
+  .cover{fill:var(--night)}
+}
 </style>
-<rect class="panel" x="3.5" y="4.5" width="357" height="99" rx="13"/>
-<rect x="19" y="22" width="43" height="43" rx="12" fill="#cef2e5"/>
-<path transform="translate(27 30) scale(1.12)" d="M3 5h18v14H3z M10 9l5 3-5 3z" stroke="#136957" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
-<path d="M329 34l10-10m-9 0h9v9" fill="none" stroke="#8695ae" stroke-width="1.6"/>
-<text x="76" y="37" font-size="17" font-weight="bold">qingying</text>
-<text x="76" y="60" font-size="13" class="meta">本地视频压缩与音频抽取桌面应用</text>
-<circle cx="80" cy="82" r="4" fill="#637dde"/>
-<text x="91" y="86" class="meta" font-size="12">TypeScript</text>
+<defs><clipPath id="panel"><rect width="370" height="162" rx="14"/></clipPath></defs>
+<g clip-path="url(#panel)">
+<rect class="cover" width="370" height="162" fill="#aee6d7" style="--night:#13483f"/>
+<g transform="translate(0 0)"><g transform="translate(42 24)">
+<rect width="286" height="114" rx="12" fill="white"/>
+<rect x="15" y="15" width="48" height="39" rx="6" fill="#133e39"/>
+<path d="M34 28l12 7-12 7Z" fill="#89f5d1"/>
+<text x="75" y="29" font-weight="bold" font-size="15" fill="#19243a">Coastline.mp4</text>
+<text x="75" y="47" font-size="11" fill="#586979">1080p　/　H.264　/　AAC</text>
+<path d="M16 74H270" stroke="#def0eb" stroke-width="5"/><path d="M16 74H188" stroke="#0fa585" stroke-width="5"/>
+<text x="16" y="97" font-size="11" fill="#00775e">Compressing video<tspan x="245">68%</tspan></text></g></g>
+</g>
+<text class="ink" x="1" y="196" font-size="19" font-weight="bold">qingying</text>
+<text class="muted" x="336" y="195" text-anchor="end" font-size="13">TypeScript</text>
+<path d="M354 195l12-12m-11 0h11v11" fill="none" stroke="#6583bb" stroke-width="2"/>
+<text class="muted" x="1" y="224" font-size="14">本地视频压缩与音频抽取桌面应用</text>
 </svg>
